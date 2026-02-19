@@ -1,0 +1,1 @@
+Mendengar suaramu ibu di saat alam tak lagi sama. Merasa pilu sehari menjelang ramadhan, bukan rintihan...  Hanya serupa panggilan, ungkapan dalam nada ceriamu. Apakah ini pertanda kau bahagia Ibu... Apakah aku sekarang telah berhasil menempati hatimu.  Dan kau ingin katakan bahwa akupun sama memiliki arti dalam hidupmu.
